@@ -1,2 +1,4 @@
 /aenv
 ./aenv
+config.bat
+node_modules
